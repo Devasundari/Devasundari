@@ -1,6 +1,6 @@
 # Hi there, I'm Devasundari 👋
 
-### Cloud & DevOps Engineer | Azure | AWS | Automation
+### Cloud & DevOps Engineer Trainee | Azure | AWS | Automation
 
 Computer Science Engineering graduate passionate about cloud computing, DevOps, and infrastructure automation.
 
@@ -11,16 +11,29 @@ I enjoy building projects, automating workflows, and exploring cloud technologie
 - 🐳 Building with Docker, Jenkins, Terraform, and Kubernetes
 
 ---
-
 ## 🛠️ Technical Skills
 
-**Cloud:** Azure, AWS
+### Cloud Platforms
 
-**DevOps:** Docker, Jenkins, GitHub Actions, Argo CD
+\<p>   \<img src="[https://skillicons.dev/icons?i=azure,aws](https://skillicons.dev/icons?i=azure,aws)" alt="Azure and AWS" /> \</p>
 
-**Infrastructure & Monitoring:** Terraform, Kubernetes, Ansible, Linux, Bash, Prometheus, Grafana
+### DevOps & CI/CD
 
-**Programming & Development:** Python, Java, JavaScript, React, MySQL, Git
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,jenkins,githubactions,argo](https://skillicons.dev/icons?i=docker,jenkins,githubactions,argo)" alt="Docker, Jenkins, GitHub Actions, and Argo CD" />
+\</p>
+
+### Infrastructure & Monitoring
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=terraform,kubernetes,ansible,linux,bash,prometheus,grafana](https://skillicons.dev/icons?i=terraform,kubernetes,ansible,linux,bash,prometheus,grafana)" alt="Terraform, Kubernetes, Ansible, Linux, Bash, Prometheus, and Grafana" />
+\</p>
+
+### Programming & Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,react,mysql,git](https://skillicons.dev/icons?i=python,java,js,react,mysql,git)" alt="Python, Java, JavaScript, React, MySQL, and Git" />
+\</p>
 
 ---
 
